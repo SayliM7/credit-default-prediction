@@ -1,0 +1,6 @@
+{
+  "roc_auc": 0.828152380952381,
+  "pr_auc": 0.6694667381624467,
+  "recall_at_precision_90": 0.0,
+  "threshold_at_target_precision": 0.9879609432785619
+}
